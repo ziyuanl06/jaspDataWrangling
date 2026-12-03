@@ -36,5 +36,29 @@ Form
 			title			: qsTr("Variables")
 			allowedColumns	: ["scale", "ordinal", "nominal"]      // any column type
 		}
+
+		AssignedVariablesList
+		{
+			name			: "split"                          // → options$variables
+			title			: qsTr("Split")
+			allowedColumns	: ["nominal"]      // any column type
+		}
+
+
+	}
+
+	TextField
+	{
+		name			: "missingValueType"
+		label			: qsTr("Treat")
+		afterLabel		: qsTr("as missing value")
+		defaultValue	: "NaN, NA, 999"
+		fieldWidth		: 100
+	}
+
+	CheckBox
+	{
+		name	: "percentageMissing"
+		label	: qsTr("Show percentage missing")
 	}
 }
