@@ -1,0 +1,21 @@
+Package: jaspDataWrangling
+Type: Package
+Title: Data Wrangling Tools for JASP
+Version: 0.0.1
+Date: 2026-11-09
+Author: JASP Student Developers Group
+Website: https://ziyuanl06.github.io/JASP-Student-Developers-2026-2027/
+Maintainer: Leo Liu <ziyuanl06@gmail.com>
+Description: A teaching module built step by step by the JASP Student
+    Developers Group (2026-27). It starts as an empty window and grows,
+    session by session, into tools that diagnose and fix messy data.
+License: GPL (>= 2)
+Encoding: UTF-8
+Imports:
+  jaspBase,
+  jaspGraphs,
+  ggplot2,
+  stats
+Remotes:
+  jasp-stats/jaspBase,
+  jasp-stats/jaspGraphs
